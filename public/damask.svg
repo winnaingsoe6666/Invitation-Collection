@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="68" viewBox="0 0 68 68" fill="none" stroke="#e8bf73" stroke-opacity=".24" stroke-width="1">
+<path d="M34 0L68 34 34 68 0 34Z"/>
+<g id="a"><path d="M34 34Q21 24 34 12Q47 24 34 34ZM34 30Q29 25 34 20Q39 25 34 30"/></g>
+<use href="#a" transform="rotate(90 34 34)"/><use href="#a" transform="rotate(180 34 34)"/><use href="#a" transform="rotate(270 34 34)"/>
+<circle cx="34" cy="34" r="4"/></svg>

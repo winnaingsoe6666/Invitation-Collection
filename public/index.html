@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Invitation Collection</title>
+    <link rel="stylesheet" href="gallery.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <g id="twig" fill="none" stroke="currentColor" stroke-width="1.1">
+          <path
+            d="M1 19Q20 11 49 24T107 14M22 16Q31 17 45 7M45 22Q57 31 73 30M63 28Q75 24 82 11"
+          />
+          <path
+            d="M27 16Q18 1 7 6Q10 16 27 16ZM36 19Q22 30 13 23Q20 17 36 19ZM37 12Q39 3 54 3Q50 13 37 12ZM50 24Q44 16 63 14Q59 23 50 24ZM66 30Q79 23 90 32Q76 37 66 30ZM77 19Q74 5 92 2Q87 17 77 19ZM93 22Q107 14 118 20Q108 28 93 22Z"
+          />
+        </g>
+        <symbol viewBox="0 0 24 24" id="link">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+          >
+            <path
+              d="M10 13.5a5 5 0 0 1 0-7l3-3a5 5 0 0 1 7 7l-2 2M14 10.5a5 5 0 0 1 0 7l-3 3a5 5 0 0 1-7-7l2-2"
+            />
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+    <main>
+      <header>
+        <div class="ornament">
+          <svg viewBox="0 0 120 40"><use href="#twig" /></svg
+          ><span>Weddings &amp; Ceremonies</span
+          ><svg viewBox="0 0 120 40"><use href="#twig" /></svg>
+        </div>
+        <h1>Invitation <em>Collection</em></h1>
+        <p>Choose a design to open the full invitation.</p>
+      </header>
+      <div class="collection">
+        <article id="pearl">
+          <a
+            class="design"
+            href="./pearl/?preview"
+            aria-label="Open Pearl Heart"
+          >
+            <div class="art">
+              <iframe
+                title="Pearl Heart cover"
+                src="./pearl/?tile"
+                loading="eager"
+                tabindex="-1"
+                aria-hidden="true"
+                inert
+              ></iframe>
+            </div>
+            <div class="label">
+              <h2>Pearl Heart</h2>
+              <span>English</span>
+            </div>
+          </a>
+          <button
+            data-path="./pearl/"
+            aria-label="Copy direct link for Pearl Heart"
+            title="Copy direct link"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#link" />
+            </svg>
+          </button>
+        </article>
+        <article id="gazette">
+          <a
+            class="design"
+            href="./gazette/?preview"
+            aria-label="Open Myanmar Gazette"
+          >
+            <div class="art">
+              <iframe
+                title="Myanmar Gazette cover"
+                src="./gazette/?tile"
+                loading="eager"
+                tabindex="-1"
+                aria-hidden="true"
+                inert
+              ></iframe>
+            </div>
+            <div class="label">
+              <h2>Myanmar Gazette</h2>
+              <span>Burmese</span>
+            </div>
+          </a>
+          <button
+            data-path="./gazette/"
+            aria-label="Copy direct link for Myanmar Gazette"
+            title="Copy direct link"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#link" />
+            </svg>
+          </button>
+        </article>
+        <article id="jade">
+          <a
+            class="design"
+            href="./jade/?preview"
+            aria-label="Open Jade &amp; Fern"
+          >
+            <div class="art">
+              <iframe
+                title="Jade &amp; Fern cover"
+                src="./jade/?tile"
+                loading="eager"
+                tabindex="-1"
+                aria-hidden="true"
+                inert
+              ></iframe>
+            </div>
+            <div class="label">
+              <h2>Jade &amp; Fern</h2>
+              <span>English &amp; Burmese</span>
+            </div>
+          </a>
+          <button
+            data-path="./jade/"
+            aria-label="Copy direct link for Jade &amp; Fern"
+            title="Copy direct link"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#link" />
+            </svg>
+          </button>
+        </article>
+        <article id="shinbyu">
+          <a
+            class="design"
+            href="./shinbyu/?preview"
+            aria-label="Open Golden Shinbyu"
+          >
+            <div class="art">
+              <iframe
+                title="Golden Shinbyu cover"
+                src="./shinbyu/?tile"
+                loading="eager"
+                tabindex="-1"
+                aria-hidden="true"
+                inert
+              ></iframe>
+            </div>
+            <div class="label">
+              <h2>Golden Shinbyu</h2>
+              <span>Burmese · Shinbyu</span>
+            </div>
+          </a>
+          <button
+            data-path="./shinbyu/"
+            aria-label="Copy direct link for Golden Shinbyu"
+            title="Copy direct link"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#link" />
+            </svg>
+          </button>
+        </article>
+      </div>
+    </main>
+    <div class="toast" role="status"></div>
+    <script>
+      let timer;
+      for (const button of document.querySelectorAll("button[data-path]")) {
+        button.onclick = async () => {
+          const url = new URL(button.dataset.path, location.href).href;
+          try {
+            if (location.protocol === "file:") throw Error();
+            await navigator.clipboard.writeText(url);
+          } catch {
+            window.prompt(
+              location.protocol === "file:"
+                ? "Deploy the project to share this page online."
+                : "Copy this invitation link",
+              url,
+            );
+            return;
+          }
+          const note = document.querySelector(".toast");
+          note.textContent =
+            button.parentElement.querySelector("h2").textContent +
+            " link copied";
+          note.classList.add("show");
+          clearTimeout(timer);
+          timer = setTimeout(() => note.classList.remove("show"), 2400);
+        };
+      }
+    </script>
+  </body>
+</html>

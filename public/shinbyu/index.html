@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="my">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ရှင်ပြုအလှူတော်မင်္ဂလာ</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="ceremony.js"></script>
+    <script defer src="main.js"></script>
+    <script defer src="../collection.js"></script>
+  </head>
+  <body>
+    <main>
+      <section id="cover">
+        <a href="#invitation" class="stationery">
+          <div class="insert" aria-hidden="true">
+            <p>နမော တဿ ဘဂဝတော အရဟတော သမ္မာသမ္ဗုဒ္ဓဿ</p>
+            <strong>ရှင်ပြုအလှူတော် ဖိတ်ကြားလွှာ</strong>
+            <div data-hosts></div>
+            <div data-date></div>
+            <div data-city></div>
+          </div>
+          <div class="sleeve">
+            <img src="family.webp" alt="ရှင်လောင်းနှစ်ဦးနှင့် မိဘများ" />
+            <h1><small>သားရှင်ပြု</small>အလှူတော်မင်္ဂလာ</h1>
+          </div>
+        </a>
+        <a class="action" href="#invitation">ဖိတ်စာဖွင့်ရန်</a>
+      </section>
+      <section id="invitation">
+        <div class="inner">
+          <div class="lotus">❦</div>
+          <p>နမော တဿ ဘဂဝတော အရဟတော သမ္မာသမ္ဗုဒ္ဓဿ</p>
+          <h2>ရှင်ပြုအလှူတော် ဖိတ်ကြားလွှာ</h2>
+          <p class="family" data-hosts></p>
+          <p>တို့၏ သားရတနာများဖြစ်ကြသော</p>
+          <p class="family" data-sons></p>
+          <p>
+            တို့အား သာသနာ့ဘောင်သို့ သွတ်သွင်း၍ ရှင်သာမဏေပြုပေးမည့် အလှူတော်မင်္ဂလာသို့ မိသားစုနှင့်အတူ ကြွရောက်၍
+            ကုသိုလ်အမျှ ယူတော်မူကြပါရန် ခင်မင်လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။
+          </p>
+          <hr />
+          <p data-date></p>
+          <p data-city></p>
+          <button id="save">ပြက္ခဒိန်တွင် မှတ်ရန်</button>
+        </div>
+      </section>
+      <nav>
+        <a href="#plan">အစီအစဉ်</a><a href="#venue">အလှူပွဲနေရာ</a
+        ><a href="#reply">စာပြန်လွှာ</a>
+      </nav>
+      <section class="spread" id="plan">
+        <div>
+          <span lang="en">Ceremony</span>
+          <h2>အလှူပွဲအစီအစဉ်</h2>
+          <ol></ol>
+        </div>
+        <div id="venue">
+          <span lang="en">Venue</span>
+          <h2 data-city></h2>
+          <p data-address></p>
+          <a id="map" target="_blank" rel="noopener" hidden>မြေပုံကြည့်ရန်</a>
+          <hr />
+          <details>
+            <summary>ဘာဝတ်လာရမလဲ။</summary>
+            ကျောင်းတိုက်အတွင်း ဝင်ရောက်ရန် သင့်လျော်သော ယဉ်ကျေးလုံခြုံသည့် ဝတ်စုံဖြင့် ကြွရောက်ပေးပါ။
+          </details>
+          <details>
+            <summary>ဆုတောင်းစာပို့လို့ရပါသလား။</summary>
+            အောက်ပါ စာပြန်လွှာတွင် ဆုတောင်းစာသီးသန့်ကို ရွေးချယ်ပြီး အလှူရှင်မိသားစုထံ ပို့ပေးနိုင်ပါတယ်။
+          </details>
+        </div>
+      </section>
+      <section id="reply">
+        <form>
+          <span lang="en">RSVP</span>
+          <h2>အလှူရှင်မိသားစုထံ စာပြန်ရန်</h2>
+          <label
+            >အမည်<input name="guest" required maxlength="90" autocomplete="name"
+          /></label>
+          <label
+            >တက်ရောက်မှု<select name="status">
+              <option>ဝမ်းမြောက်စွာ တက်ရောက်ပါမည်။</option>
+              <option>မတက်ရောက်နိုင်ပါ။</option>
+              <option>ဆုတောင်းစာသီးသန့်</option>
+            </select></label
+          >
+          <label
+            >ဆုမွန်ကောင်း သို့မဟုတ် မှတ်ချက်<textarea
+              rows="3"
+              name="note"
+              maxlength="1200"
+            ></textarea>
+          </label>
+          <p>စာကို ကူးယူပြီး အလှူရှင်မိသားစုထံ ပို့ပေးပါ။</p>
+          <button id="share" type="submit">မျှဝေရန်</button>
+          <button id="copy" type="button">စာကူးယူရန်</button>
+          <p role="status"></p>
+          <textarea id="manual" aria-label="စာပြန်လွှာ" hidden readonly></textarea>
+        </form>
+        <a href="#cover">ဖိတ်စာမျက်နှာဖုံးသို့</a>
+      </section>
+    </main>
+    <script src="../interiors.js" data-theme="shinbyu"></script>
+  </body>
+</html>

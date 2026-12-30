@@ -1,0 +1,192 @@
+/* Each theme is attached exclusively to a section after #cover. */
+[data-decor] {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  --gold: #a87730;
+  --glow: #ffdf91;
+  --spray: min(26vw,390px);
+  --pin: min(15vw,186px);
+  --margin: min(12vw,175px);
+}
+[data-decor=pearl] {
+  --bouquet:url(pearl/roses.webp);
+  --gold:#ab814d;
+  --glow:#fff8de;
+  --ground:linear-gradient(#fff9eb44,#faefe544),url(pearl/silk.webp) center/cover;
+}
+[data-decor=gazette] {
+  --bouquet:url(gazette/offering.webp);
+  --ground:url(damask.svg) center/68px,radial-gradient(ellipse at 50% 35%,#a63234,#670c18 68%,#400815);
+}
+[data-decor=jade] {
+  --bouquet:url(jade/fern.webp);
+  --ground:linear-gradient(125deg,#1d4a40dd,#335c50aa 50%,#133c34ee),url(jade/silk.webp) center/cover;
+}
+[data-decor=shinbyu] {
+  --bouquet:url(shinbyu/lotus.webp);
+  --ground:linear-gradient(142deg,#7f242e77,#4c0612cd),url(shinbyu/marble.webp) center/cover;
+}
+[data-decor]:is(#invitation,#reply,#attire) {
+  background:var(--ground);
+  padding-block:clamp(95px,10vw,160px);
+}
+[data-decor] .illumination,[data-decor] .garnish {
+  position:absolute;
+  inset:0;
+  max-width:none;
+  pointer-events:none;
+  user-select:none;
+}
+[data-decor] .illumination{z-index:-1}
+[data-decor] :is(.illumination,.garnish)::before,
+[data-decor] :is(.illumination,.garnish)::after {
+  content:"";position:absolute;
+  width:var(--spray);aspect-ratio:1;
+  background:var(--bouquet) center/contain no-repeat;
+  filter:drop-shadow(0 6px 6px #401f0b29);
+}
+[data-decor] .illumination::before{left:-2%;top:-1%}
+[data-decor] .illumination::after{right:-2%;bottom:-1%;transform:rotate(180deg)}
+[data-decor] .garnish{z-index:1}
+[data-decor] .garnish::before,[data-decor] .garnish::after{width:var(--pin)}
+[data-decor] .garnish::before{right:-5%;top:-4%;transform:scaleX(-1)}
+[data-decor] .garnish::after{left:-5%;bottom:-4%;transform:scaleY(-1)}
+[data-decor] :is(.arch,.inner,form) {
+  position:relative;isolation:isolate;
+  box-shadow:0 18px 40px #28130033,0 3px 6px #32140533,inset 0 0 44px #a3762817;
+  padding-block:clamp(74px,7vw,100px);
+}
+[data-decor=pearl] .arch .garnish::before{top:9%;right:-2%}
+[data-decor=pearl] .arch{padding-top:106px}
+[data-decor=pearl] .arch,[data-decor=pearl] form{
+  border:4px double #d6b889;
+  background:linear-gradient(120deg,#fffdf9,#fff7f0);
+}
+[data-decor=jade] :is(.inner,form) {
+  border-radius:60px 4px 60px 4px;
+  background:linear-gradient(122deg,#f0f2dc,#fffef3 43%,#f4f1da);
+}
+[data-decor=gazette] :is(.inner,form){
+  border:4px double #b58a4b;
+  background:linear-gradient(125deg,#ffefd3,#fffaf0 48%,#fcedd5);
+}
+[data-decor=shinbyu] :is(.inner,form) {
+  border:5px double #ce9d50;
+  background:linear-gradient(120deg,#ffe2a7,#fff7dd 44%,#ffedbf);
+}
+[data-decor] .crest {
+  display:flex;align-items:center;justify-content:center;
+  gap:12px;color:var(--gold);margin:0 auto 19px;
+}
+[data-decor] .crest svg{display:block;width:66px;height:46px;filter:drop-shadow(0 1px 1px #a96d2522)}
+[data-decor] .crest:before,[data-decor] .crest:after {
+  content:"";width:min(12vw,70px);height:1px;background:linear-gradient(90deg,transparent,currentColor);
+}
+[data-decor] .crest:after{transform:rotate(180deg)}
+[data-decor] details~.crest{margin:28px auto 0}
+[data-decor] details~.crest svg{width:42px;height:32px}
+[data-decor].spread{
+  max-width:none;
+  padding-inline:max(9vw,calc((100% - 1200px)/2));
+  padding-block:var(--margin);
+  border-block:1px solid #b088504d;
+  background:radial-gradient(ellipse at center,#fffef9,#fcf4e3);
+  --spray:min(17vw,238px);
+}
+[data-decor=jade].spread{background:radial-gradient(ellipse,#fffef7 45%,#e8ebd9)}
+[data-decor=gazette].spread{background:linear-gradient(135deg,#f8ead4,#fffaf0 50%,#f7ead3)}
+[data-decor].spread:not(#plan) .illumination{transform:scaleX(-1)}
+[data-decor].spread :is(#venue,#place) img{
+  width:100%;height:auto;object-fit:contain;
+}
+[data-decor=gazette] #venue img{
+  padding:6px;border:1px solid #bb954d;background:#fff9ed;
+  box-shadow:0 7px 20px #6a281426;
+}
+[data-decor] ol time{font-variant-numeric:lining-nums}
+[data-decor] ol li{border-color:#b58a4f66}
+[data-decor] details{border-color:#b58a4f88}
+[data-decor] summary{padding-block:3px}
+[data-decor] button{
+  box-shadow:inset 0 0 0 3px #ffffff18,inset 0 0 0 4px #d8b77a99,0 3px 7px #4c200e16;
+}
+[data-decor] :is(textarea,input,select){background:#fffef8de;border-color:#ba995cb3}
+[data-decor] :is(textarea,input,select):focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+[data-decor]#attire{
+  padding-block:clamp(112px,10vw,162px);
+  --spray:min(24vw,300px)
+}
+[data-decor=pearl]#attire{background:linear-gradient(#fff9ecce,#fff4e3bf),url(pearl/silk.webp) center/cover}
+[data-decor]#attire .crest{margin-block:18px}
+[data-decor]:not([data-decor=pearl])#attire .crest{color:#f7d394}
+[data-decor]#attire ul li::before{
+  background-image:linear-gradient(135deg,transparent 20%,#fff4 39%,transparent 54%,#30190815 68%,transparent 93%);
+  outline:1px dashed #d2af6b;outline-offset:7px;
+}
+[data-decor]#attire ul{gap:clamp(22px,5vw,66px)}
+[data-decor].end .illumination{transform:scaleX(-1)}
+[data-decor].end .reveal{padding:45px 5%;background:#fffbefed;outline:1px solid #c7ad7c;outline-offset:-9px;box-shadow:0 8px 20px #5e3d2619;width:min(730px,90vw)}
+/* Ambient highlights stay in the outside gutters. */
+[data-decor] .illumination i{
+ position:absolute;left:var(--edge);top:var(--level);
+ width:var(--diameter);aspect-ratio:1;opacity:.65;
+ border-radius:50%;background:radial-gradient(circle at 32% 26%,white 10%,var(--glow) 36%,#c39749 80%);
+ box-shadow:0 0 8px #ffe89899;
+}
+[data-decor] .illumination i:nth-child(even){left:auto;right:var(--edge)}
+[data-decor] .illumination i:nth-child(3n+1){
+ clip-path:polygon(50% 0,60% 39%,100% 50%,60% 61%,50% 100%,40% 61%,0 50%,40% 39%);
+ border-radius:0;scale:1.45;
+}
+[data-decor=jade] .illumination i:nth-child(3n),
+[data-decor=shinbyu] .illumination i:nth-child(3n){
+ border-radius:100% 0 100% 0;scale:1 1.6;rotate:33deg;background:linear-gradient(50deg,#c19443,#ffefb6);
+}
+[data-decor].spread .illumination i{--edge:3% !important;opacity:.4}
+@media(prefers-reduced-motion:no-preference){
+ [data-decor].visible-art .illumination i{animation:floatGently var(--duration) var(--delay) ease-in-out infinite alternate}
+ [data-decor].visible-art .illumination i:nth-child(3n+1){animation:twinkle 4.8s var(--delay) ease-in-out infinite}
+}
+@keyframes floatGently{from{opacity:.24;transform:translateY(24px) rotate(-25deg)}to{opacity:.9;transform:translateY(-22px) rotate(42deg)}}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.45)}50%{opacity:1;transform:scale(1.28)}}
+@media(max-width:900px){
+ [data-decor]{--spray:32vw;--pin:min(23vw,145px)}
+ [data-decor].spread{--spray:min(27vw,140px);--margin:min(28vw,136px);padding-inline:7%}
+ [data-decor] .garnish:before{top:-24px;right:-14px}
+ [data-decor] .garnish:after{bottom:-24px;left:-14px}
+ [data-decor=pearl] .arch .garnish:before{top:10%;right:0}
+ [data-decor] .illumination i{--edge:1% !important;max-width:7px}
+ [data-decor] .illumination i:nth-child(3n){display:none}
+ [data-decor]#attire{--spray:29vw}
+ [data-decor]#attire ul{gap:25px}
+}
+@media(max-width:500px){
+ [data-decor]#attire ul{display:grid;grid-template-columns:repeat(2,1fr);max-width:270px;margin:32px auto 14px}
+ [data-decor]#attire ul li:before{width:65px}
+ [data-decor].spread{padding-inline:8%}
+ [data-decor=pearl] .arch .garnish:before{top:6%}
+ [data-decor]#reply form{padding-top:76px;padding-bottom:90px}
+}
+/* Keep the offering bowl and lotus aligned to their corner directions. */
+:is([data-decor=gazette],[data-decor=shinbyu]) .garnish:after{width:calc(var(--pin)*.82)}
+:is([data-decor=gazette],[data-decor=shinbyu]).spread .illumination:after{width:calc(var(--spray)*.72)}
+:is([data-decor=gazette],[data-decor=shinbyu]).spread .illumination:before{width:calc(var(--spray)*.85)}
+[data-decor]#reply .illumination{transform:scaleX(-1)}
+[data-decor]#reply .garnish:before{left:-4%;right:auto;transform:none}
+[data-decor]#reply .garnish:after{left:auto;right:-4%;transform:rotate(180deg)}
+[data-decor]#invitation .inner .crest{margin-bottom:22px}
+[data-decor]#invitation .inner .crest svg{width:80px;height:60px}
+@media(max-width:600px){
+ [data-decor]#attire ul{margin-top:32px}
+ [data-decor]#invitation .inner{padding-inline:30px}
+ [data-decor=shinbyu]#invitation .inner{padding-top:56px}
+ [data-decor]#invitation .inner .crest svg{width:64px;height:45px}
+}
+/* Leave the lotus petals and gold bowl visible at the page edge. */
+:is([data-decor=gazette],[data-decor=shinbyu]) .illumination:after{right:-.6%;bottom:-1.5%}
+:is([data-decor=gazette],[data-decor=shinbyu]) .illumination:before{left:-.6%;top:-.5%}
+@media(max-width:900px){
+ [data-decor].spread .illumination i{--edge:1% !important}
+ [data-decor] .illumination i:nth-child(4n){--edge:2.5% !important}
+}

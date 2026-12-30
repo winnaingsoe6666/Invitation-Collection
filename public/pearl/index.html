@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kyan & Nadi | Wedding Invitation</title>
+    <link
+      rel="preload"
+      href="script.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="cover.css" />
+    <link rel="stylesheet" href="details.css" />
+    <script defer src="reply.js"></script>
+  <script src="../collection.js" defer></script>
+</head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <path id="leaf" d="M0 0Q2 -9 14 -10Q10 -1 0 0" fill="currentColor" />
+        <g id="twig">
+          <path
+            d="M100 13Q79 23 48 14T4 16"
+            stroke="currentColor"
+            fill="none"
+          />
+          <use href="#leaf" transform="translate(22 11) rotate(190)" />
+          <use href="#leaf" transform="translate(36 12) rotate(-101)" />
+          <use href="#leaf" transform="translate(42 13) rotate(183)" />
+          <use href="#leaf" transform="translate(57 16) rotate(-93)" />
+          <use href="#leaf" transform="translate(66 18) rotate(183)" />
+          <use href="#leaf" transform="translate(79 18) rotate(-95)" />
+          <use href="#leaf" transform="translate(87 17) rotate(172)" />
+        </g>
+        <g id="sprig">
+          <use href="#twig" />
+          <use href="#twig" transform="translate(200) scale(-1 1)" />
+          <path
+            fill="currentColor"
+            d="M100 16Q86 6 95 4Q98 4 100 7Q107 0 110 7Q111 10 100 16"
+          />
+        </g>
+      </defs>
+    </svg>
+    <main>
+      <section class="hero" id="cover">
+        <a
+          class="card"
+          href="#invitation"
+          aria-label="Open Kyan and Nadi’s wedding invitation, 22 November 2026"
+        >
+          <div class="paper"><i></i><i></i><i></i></div>
+          <i class="glint"></i><i class="glint second"></i>
+          <div class="print">
+            <p class="script">Wedding Invitation</p>
+            <h1>Kyan <span class="heart">♥</span> Nadi</h1>
+            <p class="date">22 November 2026</p>
+            <div class="calendar"></div>
+            <svg class="flourish" viewBox="0 0 200 30">
+              <use href="#sprig" />
+            </svg>
+          </div>
+        </a>
+        <a class="open" href="#invitation"
+          >Scroll to open<svg width="20" height="12" viewBox="0 0 20 12">
+            <path d="M1 1L10 9L19 1" stroke="currentColor" fill="none" /></svg
+        ></a>
+      </section>
+      <section class="letter" id="invitation">
+        <div class="arch reveal">
+          <svg
+            class="rings"
+            viewBox="0 0 120 90"
+            fill="none"
+            stroke="#b18b50"
+            stroke-width="2"
+          >
+            <circle cx="45" cy="55" r="29" />
+            <circle cx="77" cy="55" r="29" />
+            <circle cx="45" cy="55" r="25" />
+            <circle cx="77" cy="55" r="25" />
+            <path fill="#fffbf5" d="M61 26L49 11L55 4H67L73 11Z" />
+            <path
+              d="M49 11H73M55 4L58 11L61 26L65 11L67 4M37 2L43 9M80 10L87 3M34 16L42 18M81 17L90 15"
+            />
+          </svg>
+          <p class="label">Together with our families</p>
+          <h2>Kyan &amp; Nadi</h2>
+          <p>
+            We invite you to join us as we exchange our vows and celebrate the
+            beginning of our life together.
+          </p>
+          <p>It would mean so much to have you there.</p>
+          <svg class="flourish" viewBox="0 0 200 30"><use href="#sprig" /></svg>
+        </div>
+      </section>
+      <nav aria-label="Wedding details">
+        <a href="#plan">Schedule</a><a href="#place">Venue</a
+        ><a href="#attire">Dress code</a><a href="#gifts">Gifts</a
+        ><a href="#questions">FAQ</a><a href="#reply">RSVP</a>
+      </nav>
+      <section class="spread" id="plan">
+        <div class="reveal">
+          <p class="label">The wedding day</p>
+          <h2>Our celebration</h2>
+          <p>From the first hello to the last toast</p>
+          <ol>
+            <li>
+              Welcome
+              <small>Time to find your seat and greet old friends.</small>
+            </li>
+            <li>The ceremony <small>We’ll exchange vows and rings.</small></li>
+            <li>
+              The reception
+              <small>Join us for a meal and a toast to our families.</small>
+            </li>
+          </ol>
+        </div>
+        <div id="place" class="reveal">
+          <img
+            src="garden.webp"
+            alt="Watercolor of a garden aisle and a rose-covered wedding arch"
+            width="1536"
+            height="1024"
+          />
+          <p class="label">The venue</p>
+          <h2>Where we’ll gather</h2>
+          <p>
+            We’ll share the address, directions and arrival time with you soon.
+          </p>
+        </div>
+      </section>
+      <section class="attire" id="attire">
+        <div class="reveal">
+          <p class="label">Dress code</p>
+          <h2>Our wedding colors</h2>
+          <p>Soft shades we love, for a little inspiration.</p>
+          <ul>
+            <li style="--tone: #dabc92">Champagne</li>
+            <li style="--tone: #dcaea5">Blush</li>
+            <li style="--tone: #a2aa90">Sage</li>
+            <li style="--tone: #a08a7a">Taupe</li>
+          </ul>
+          <p>Wear what makes you feel most like yourself.</p>
+        </div>
+      </section>
+      <section class="spread notes">
+        <div id="gifts" class="reveal">
+          <svg
+            width="82"
+            height="82"
+            viewBox="0 0 100 100"
+            fill="none"
+            stroke="#a6804c"
+            stroke-width="2"
+          >
+            <path
+              d="M10 35H90V51H10ZM16 51V90H84V51M45 35V90M55 35V90M50 35C4 35 13 -12 50 35C87 -12 96 35 50 35ZM50 35Q41 28 28 61M50 35Q59 28 72 61"
+            />
+          </svg>
+          <p class="label">A little note on gifts</p>
+          <h2>Just bring yourself</h2>
+          <p>
+            Our favorite gift will be looking around the room and seeing the
+            people we love. A handwritten wish for our first year together would
+            mean the world to us.
+          </p>
+        </div>
+        <div id="questions" class="reveal">
+          <p class="label">Guest questions</p>
+          <h2>Before you arrive</h2>
+          <details>
+            <summary>When should I arrive?</summary>
+            <p>
+              We’ll confirm the start time with the venue details. Please allow
+              a few minutes to settle in before the ceremony.
+            </p>
+          </details>
+          <details>
+            <summary>Do I need to match the colors?</summary>
+            <p>
+              No, the palette is just a suggestion. Choose an outfit you feel
+              comfortable in.
+            </p>
+          </details>
+          <details>
+            <summary>Where will I sit?</summary>
+            <p>
+              We’ll share seating details closer to the day. If you need an
+              accessible seat, please mention it in your reply.
+            </p>
+          </details>
+          <details>
+            <summary>How do I let you know about allergies?</summary>
+            <p>
+              Include any food allergies or dietary needs in your RSVP message
+              so we can plan ahead.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="response" id="reply">
+        <form class="reveal">
+          <p class="label">A letter back to us</p>
+          <h2>RSVP</h2>
+          <p>Will you be there to celebrate with us?</p>
+          <label
+            >Your name<input
+              required
+              maxlength="90"
+              name="guest"
+              autocomplete="name"
+          /></label>
+          <label
+            >Your reply<select name="attendance">
+              <option>Joyfully accepting</option>
+              <option>Unable to attend</option>
+              <option>Sending good wishes</option>
+            </select></label
+          >
+          <label
+            >A wish or note for us<textarea
+              rows="3"
+              name="wish"
+              maxlength="1200"
+            ></textarea>
+          </label>
+          <p class="hint">
+            Share your reply with us in your messaging app, or copy it and send
+            it yourself.
+          </p>
+          <button type="submit">Share reply</button>
+          <button type="button" id="copy">Copy reply</button>
+          <p role="status" id="feedback"></p>
+          <textarea
+            aria-label="Your prepared message"
+            readonly
+            hidden
+            id="prepared"
+            rows="5"
+          ></textarea>
+        </form>
+      </section>
+      <section class="end">
+        <div class="reveal">
+          <p class="label">Sunday</p>
+          <h2>22 November 2026</h2>
+          <p>Time and venue to follow</p>
+          <button id="save">Add to calendar</button>
+          <p id="notice" role="status"></p>
+          <a class="top" style="display: inline-block" href="#cover"
+            >Back to cover</a
+          >
+        </div>
+      </section>
+    </main>
+    <script src="invitation.js"></script>
+    <script src="../interiors.js" data-theme="pearl"></script>
+  </body>
+</html>

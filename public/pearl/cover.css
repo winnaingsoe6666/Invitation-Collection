@@ -1,0 +1,380 @@
+@font-face {
+  font-family: Script;
+  src: url(script.woff2);
+}
+@font-face {
+  font-family: Book;
+  src: url(body.ttf);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  color: #503b30;
+  background: #f7eee6;
+  font:
+    1.25rem/1.5 Book,
+    serif;
+  text-align: center;
+}
+h1,
+h2,
+p {
+  margin: 0;
+  font-weight: 400;
+}
+h1,
+h2,
+.script {
+  font-family: Script, cursive;
+  line-height: 1.2;
+}
+.hero,
+.letter {
+  min-height: 100svh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+}
+.hero {
+  background: url(silk.webp) center/100% 100% no-repeat;
+  padding: 4vh 0 2vh;
+  gap: 4vh;
+}
+.card {
+  display: block;
+  position: relative;
+  width: min(78vw, 111svh, 1050px);
+  aspect-ratio: 1.5;
+  container-type: inline-size;
+  color: #48372f;
+  text-decoration: none;
+  box-shadow:
+    0 2px 2px #77604b88,
+    0 12px 19px #64473140,
+    0 27px 54px #70543b38;
+}
+.paper {
+  position: absolute;
+  inset: 0;
+  background: url(card.webp) center/100% 100%;
+}
+.print {
+  position: absolute;
+  inset: 5% 5.5% 5% 40.4%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.script {
+  font-size: 5.6cqw;
+  color: #725338;
+}
+h1 {
+  font-size: 7.3cqw;
+  margin: 0.6cqw 0 0.4cqw;
+  white-space: nowrap;
+}
+.heart {
+  font: 0.36em serif;
+  color: #ad8858;
+  vertical-align: 0.55em;
+  margin: 0 0.32em;
+}
+.date {
+  font-size: 2.85cqw;
+  line-height: 1.2;
+}
+.calendar {
+  width: 89%;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: center;
+  font:
+    2.18cqw/4.55cqw Book,
+    serif;
+  margin: 1.6cqw 0 1cqw;
+  font-variant-numeric: lining-nums;
+}
+.week {
+  font:
+    1.42cqw/3.8cqw Georgia,
+    serif;
+  color: #735c4c;
+  letter-spacing: 0.045em;
+  border-bottom: 1px solid #ae906c66;
+  margin-bottom: 0.45cqw;
+}
+.special {
+  position: relative;
+  isolation: isolate;
+  color: #fff;
+}
+.special svg {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  width: 5.65cqw;
+  filter: drop-shadow(0 1px 1px #7c533965);
+}
+.flourish {
+  width: 24cqw;
+  color: #a98757;
+}
+.glint {
+  position: absolute;
+  left: 27%;
+  top: 44%;
+  width: 3.6%;
+  aspect-ratio: 1;
+  background: white;
+  clip-path: polygon(
+    50% 0,
+    58% 41%,
+    100% 50%,
+    58% 58%,
+    50% 100%,
+    41% 58%,
+    0 50%,
+    41% 41%
+  );
+  animation: shine 4s infinite;
+}
+.glint.second {
+  top: 50%;
+  left: 34%;
+  animation-delay: -2.4s;
+  width: 2.4%;
+}
+@keyframes shine {
+  0%,
+  50%,
+  100% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  72% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+.open,
+.label,
+button,
+.top {
+  font:
+    0.83rem/1.6 Georgia,
+    serif;
+  letter-spacing: 0.21em;
+  text-transform: uppercase;
+  color: #583f2c;
+  text-decoration: none;
+}
+.open {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px;
+  position: relative;
+  text-shadow: 0 1px 4px white;
+}
+.open:before,
+.open:after {
+  content: "";
+  width: 48px;
+  height: 1px;
+  background: #a58159;
+}
+.open svg {
+  position: absolute;
+  top: 97%;
+  left: calc(50% - 10px);
+}
+.letter {
+  padding: 80px 5vw;
+  background:
+    linear-gradient(#fffcf699, #fffcf699),
+    url(silk.webp) center/cover;
+}
+.arch {
+  width: min(660px, 88vw);
+  background: #fffbf5;
+  outline: 1px solid #ba965d;
+  outline-offset: -12px;
+  border-radius: 50% 50% 3px 3px / 310px 310px 3px 3px;
+  padding: 90px 8% 54px;
+  box-shadow: 0 14px 40px #60452625;
+}
+.rings {
+  width: 110px;
+  display: block;
+  margin: auto auto 28px;
+}
+h2 {
+  font-size: clamp(3.3rem, 6vw, 5.5rem);
+  margin: 22px 0;
+}
+.arch p:not(.label) {
+  max-width: 380px;
+  margin: 0 auto 26px;
+  text-wrap: balance;
+}
+.label {
+  color: #795a38;
+}
+.arch .flourish {
+  width: 160px;
+}
+.end {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-height: 88svh;
+  padding: 90px 18px;
+  background:
+    linear-gradient(#fffbf447, #fffbf447),
+    url(silk.webp) center/100% 100%;
+}
+.end h2 {
+  font-size: clamp(3rem, 7vw, 6.2rem);
+}
+button {
+  margin: 32px auto 18px;
+  background: #644b39;
+  color: white;
+  border: 1px solid #674c34;
+  padding: 16px 25px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  transition: 0.25s;
+}
+button:hover {
+  background: #88633d;
+}
+.top {
+  font-size: 0.75rem;
+  border-bottom: 1px solid;
+  margin-top: 55px;
+}
+.reveal {
+  transition:
+    opacity 0.9s,
+    transform 0.9s;
+}
+.wait {
+  opacity: 0;
+  transform: translateY(28px);
+}
+@media (max-aspect-ratio: 4/5) {
+  .hero,
+  .end {
+    background: none;
+    gap: 5vh;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .hero:before,
+  .end:before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: url(silk.webp) center/cover;
+    transform: rotate(90deg) scaleY(-1);
+    width: 100svh;
+    height: 100vw;
+    left: calc(50% - 50svh);
+    top: calc(50% - 50vw);
+  }
+  .card {
+    width: 94vw;
+    aspect-ratio: 1/1.12;
+  }
+  .paper {
+    background: none;
+    display: flex;
+    flex-direction: column;
+  }
+  .paper i {
+    background: url(card.webp) center top/100% 277.778%;
+    height: 40.66667%;
+  }
+  .paper i:nth-child(2) {
+    background-position: center;
+    background-size: 100% 357.143%;
+    height: 18.6667%;
+  }
+  .paper i:last-child {
+    background-position: bottom;
+    height: 40.66667%;
+    background-size: 100% 277.778%;
+  }
+  .glint {
+    top: 46%;
+  }
+  .glint.second {
+    top: 50%;
+  }
+  .print {
+    inset: 6% 3.2% 6% 37.8%;
+  }
+  .script {
+    font-size: 6.45cqw;
+  }
+  h1 {
+    font-size: 8.7cqw;
+    margin: 2cqw 0;
+  }
+  .date {
+    font-size: 4.25cqw;
+  }
+  .calendar {
+    font-size: 3.65cqw;
+    line-height: 7.7cqw;
+    width: 97%;
+    margin: 4cqw auto;
+  }
+  .week {
+    font-size: 2.2cqw;
+    line-height: 6cqw;
+    letter-spacing: 0;
+  }
+  .special svg {
+    width: 8cqw;
+  }
+  .flourish {
+    width: 31cqw;
+  }
+  .arch {
+    border-radius: 50% 50% 2px 2px / 42vw 42vw 2px 2px;
+    padding-top: 64px;
+  }
+  .arch h2 {
+    font-size: min(11vw, 4rem);
+  }
+  .label {
+    font-size: 0.76rem;
+  }
+  .open {
+    font-size: 0.76rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .glint {
+    display: none;
+  }
+  .reveal {
+    transition: none;
+  }
+}

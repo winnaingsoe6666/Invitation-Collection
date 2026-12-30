@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="my">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>မင်္ဂလာသတင်းပါးလွှာ</title>
+    <link rel="preload" href="title.woff2" as="font" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="wedding.js" defer></script>
+    <script src="main.js" defer></script>
+  <script src="../collection.js" defer></script>
+</head>
+  <body>
+    <main>
+      <section class="stage" id="cover">
+        <a class="paper" href="#invitation">
+          <header>
+            <h1>မင်္ဂလာသတင်းပါးလွှာ</h1>
+            <div class="seal">
+              <span>မင်္ဂလာ</span>✦<br />လက်ထပ်ပွဲ<br />✦<span>အထူးထုတ်</span>
+            </div>
+          </header>
+          <div class="names">
+            <span data-groom></span> နှင့် <span data-bride></span>
+          </div>
+          <div class="rule"></div>
+          <img
+            class="portrait"
+            src="couple.webp"
+            alt="မြန်မာ့ရိုးရာ မင်္ဂလာဝတ်စုံဖြင့် သတို့သားနှင့် သတို့သမီး"
+          />
+          <p class="band">
+            လူကြီးမင်းကိုယ်တိုင် ကြွရောက်ချီးမြှင့်ပေးပါရန်<br />လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။
+          </p>
+          <img
+            class="gold"
+            src="table.webp"
+            alt="မင်္ဂလာအခမ်းအနားအတွက် ရွှေကလပ်နှင့် ပန်းများ"
+          />
+          <div class="rule"></div>
+          <footer><span data-city></span><span data-date></span></footer>
+        </a>
+        <a class="open" href="#invitation"
+          >ဖိတ်စာဖွင့်ရန် <span>◇</span> Open invitation</a
+        >
+      </section>
+      <section class="intro" id="invitation">
+        <div class="inner">
+          <div class="orn">❦</div>
+          <p class="cap">The invitation</p>
+          <h2><span data-groom></span> နှင့် <span data-bride></span></h2>
+          <p>
+            နှစ်ဖက်မိဘများ၏ ကောင်းချီးမင်္ဂလာဖြင့် ကျွန်ုပ်တို့နှစ်ဦး၏ မင်္ဂလာလက်ထပ်ပွဲကို ကျင်းပမည်ဖြစ်ပါသဖြင့်
+            မိသားစုနှင့်အတူ ကြွရောက်ချီးမြှင့်ပေးပါရန် ချစ်ခင်လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။
+          </p>
+          <div class="rule"></div>
+          <p data-date></p>
+          <button id="save">ပြက္ခဒိန်တွင် မှတ်ရန်</button>
+        </div>
+      </section>
+      <nav>
+        <a href="#plan">အစီအစဉ်</a><a href="#venue">နေရာ</a
+        ><a href="#attire">ဝတ်စားဆင်ယင်မှု</a><a href="#reply">RSVP</a>
+      </nav>
+      <section class="spread" id="plan">
+        <div>
+          <p class="cap">The wedding day</p>
+          <h2>မင်္ဂလာအစီအစဉ်</h2>
+          <ol></ol>
+        </div>
+        <div id="venue">
+          <img src="table.webp" alt="" />
+          <p class="cap">The venue</p>
+          <h2 data-city></h2>
+          <p data-address></p>
+          <a id="map" target="_blank" rel="noopener" hidden>မြေပုံကြည့်ရန်</a>
+        </div>
+      </section>
+      <section class="wine" id="attire">
+        <p class="cap">Dress code</p>
+        <h2>မင်္ဂလာအရောင်များ</h2>
+        <ul>
+          <li style="--c: #8d2531">Ruby</li>
+          <li style="--c: #d5aa61">Gold</li>
+          <li style="--c: #fff4d8">Ivory</li>
+          <li style="--c: #8c9e86">Sage</li>
+        </ul>
+        <p>အရောင်လေးတွေက အကြံပြုချက်သာဖြစ်ပါတယ်။<br />နှစ်သက်ရာဝတ်စုံဖြင့် ကြွရောက်နိုင်ပါတယ်။</p>
+      </section>
+      <section class="spread">
+        <div>
+          <div class="orn">❦</div>
+          <p class="cap">Wedding gifts</p>
+          <h2>မင်္ဂလာလက်ဖွဲ့</h2>
+          <p>
+            အတူတကွ ဆင်နွှဲပေးခြင်းနှင့် မေတ္တာဖြင့် ဆုမွန်ကောင်းတောင်းပေးခြင်းက ကျွန်ုပ်တို့အတွက်
+            အဖိုးတန်ဆုံးလက်ဖွဲ့ပါ။
+          </p>
+        </div>
+        <div>
+          <p class="cap">Guest notes</p>
+          <h2>သိကောင်းစရာများ</h2>
+          <details>
+            <summary>ဘယ်အချိန် ရောက်သင့်ပါသလဲ။</summary>
+            ဧည့်သည်ကြိုဆိုချိန်မှာ ရောက်လာပေးပါက နေရာအေးအေးဆေးဆေး ရွေးနိုင်ပါတယ်။
+          </details>
+          <details>
+            <summary>အစားအသောက်အတွက် ဘယ်လိုအသိပေးရမလဲ။</summary>
+            ရှောင်ရမည့်အစားအစာများကို အောက်ပါစာပြန်လွှာမှာ ထည့်ရေးပေးနိုင်ပါတယ်။
+          </details>
+          <details>
+            <summary>မတက်ရောက်နိုင်ရင် ဆုတောင်းစာပို့လို့ရပါသလား။</summary>
+            ဆုတောင်းစာသီးသန့်ကို ရွေးပြီး စာတိုလေးပို့နိုင်ပါတယ်။
+          </details>
+        </div>
+      </section>
+      <section class="wine" id="reply">
+        <form>
+          <p class="cap">R · S · V · P</p>
+          <h2>မင်္ဂလာစာပြန်လွှာ</h2>
+          <label
+            >အမည်<input name="guest" required autocomplete="name" maxlength="90"
+          /></label>
+          <label
+            >တက်ရောက်မှု<select name="status">
+              <option>ဝမ်းမြောက်စွာ တက်ရောက်ပါမည်။</option>
+              <option>မတက်ရောက်နိုင်ပါ။</option>
+              <option>ဆုတောင်းစာသီးသန့်</option>
+            </select></label
+          >
+          <label
+            >ဆုတောင်းစကား သို့မဟုတ် မှတ်ချက်<textarea
+              name="note"
+              rows="3"
+              maxlength="1200"
+            ></textarea>
+          </label>
+          <p>စာကို ကူးယူပြီး သတို့သား၊ သတို့သမီးထံ ပို့ပေးပါ။</p>
+          <button id="share" type="submit">မျှဝေရန်</button>
+          <button id="copy" type="button">စာကူးယူရန်</button>
+          <p role="status"></p>
+          <textarea id="manual" aria-label="စာပြန်လွှာ" hidden readonly></textarea>
+        </form>
+        <a href="#cover">ဖိတ်စာမျက်နှာဖုံးသို့</a>
+      </section>
+    </main>
+    <script src="../interiors.js" data-theme="gazette"></script>
+  </body>
+</html>
